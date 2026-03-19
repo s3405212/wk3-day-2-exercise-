@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Great Cliffs | Gallery</title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="gallery">
+
+  <div class="container">
+
+    <header>
+      <div class="main-header">
+        <div class="logo">
+          <h3>Great Cliffs</h3>
+        </div>
+
+        <nav class="main-menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="page2.html">Activities</a></li>
+            <li><a href="page4.html">Cliffs</a></li>
+            <li><a href="page3.html">Contact</a></li>
+            <li class="active"><a href="page5.html">Gallery</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h1>My Fourth Heading</h1>
+      <p>My Fourth paragraph.</p>
+
+      <ul id="album">
+        <!--
+        <li id="photo"><img src="https://picsum.photos/400/300?random=1" alt="Gallery image 1"></li>
+        <li id="photo"><img src="https://picsum.photos/400/300?random=2" alt="Gallery image 2"></li>
+        <li id="photo"><img src="https://picsum.photos/400/300?random=3" alt="Gallery image 3"></li>
+        <li id="photo"><img src="https://picsum.photos/400/300?random=4" alt="Gallery image 4"></li>
+        <li id="photo"><img src="https://picsum.photos/400/300?random=5" alt="Gallery image 5"></li>
+        <li id="photo"><img src="https://picsum.photos/400/300?random=6" alt="Gallery image 6"></li>
+        -->
+      </ul>
+    </main>
+
+  </div>
+
+  <script>
+    var photos = [];
+    var imageList = [];
+    var image;
+    var openList = '<li id="photo">';
+    var closeList = '</li>';
+
+    for (var i = 1; i <= 6; i++) {
+      photos.push('<img src="https://picsum.photos/400/300?random=' + i + '" alt="Gallery image ' + i + '">');
+      image = openList + photos[photos.length - 1] + closeList;
+      imageList.push(image);
+    }
+
+    document.getElementById("album").innerHTML = imageList.join("");
+  </script>
+
+</body>
+</html>
